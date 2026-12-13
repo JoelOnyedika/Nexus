@@ -72,7 +72,7 @@ then try to break the rules.
 - [x] Approvals, notifications, comments, files, dashboards
 - [x] Audit log, workflow engine, analytics RPC, global search, entity timelines
 - [x] Database test-suite
-- [ ] Web app (auth, onboarding, dashboard, CRM board, kanban, approvals, team, workflows)
+- [~] Web app: auth, onboarding, invites, shell and Overview dashboard done; CRM, projects, approvals, team, automations next
 - [ ] Edge Functions (e-mail delivery, workflow worker)
 - [ ] Demo data + one-click demo workspace
 - [ ] Deployment guide
